@@ -1,0 +1,10 @@
+ABC Pharmaceuticals has reported a product quality complaint
+regarding Paracetamol API 500 mg, Batch BATCH-001.
+
+The customer reported discoloration in the received product.
+Approximately 25 kg of material is affected.
+
+The product was manufactured on July 1, 2026 and expires
+on June 30, 2028.
+
+Please investigate this issue urgently.
